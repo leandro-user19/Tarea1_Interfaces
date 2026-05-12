@@ -1,13 +1,26 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-void main() {
-  //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-  // to see how IntelliJ IDEA suggests fixing it.
-  IO.println(String.format("Hello and welcome!"));
+import java.util.Scanner;
 
-  for (int i = 1; i <= 5; i++) {
-    //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-    // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-    IO.println("i = " + i);
-  }
+public class Main{
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        Certificado c1 = new Certificado();
+        System.out.println("Ingrese el tipo de certificado: ");
+        c1.tipoCertificado=sc.nextLine();
+
+        ActaNotas a1 = new ActaNotas();
+        System.out.println("Ingrese el nombre del acta de notas: ");
+        a1.nombre=sc.nextLine();
+
+        HorarioAcademico h1 = new HorarioAcademico();
+        System.out.println("Cuantas materias tiene su horario: ");
+        h1.cantidadMaterias=sc.nextInt();
+
+        System.out.println("----Sistema academico de documentos----");
+        System.out.println("Certificado: "+c1.tipoCertificado);
+        System.out.println("Acta de notas: "+a1.nombre);
+        System.out.println("Horario academico: "+h1.cantidadMaterias);
+
+
+    }
 }

@@ -1,4 +1,8 @@
-package PACKAGE_NAME;
+public class ActaNotas implements Imprimible{
+    public String nombre;
 
-public class ActaNotas {
+    @Override
+    public void imprimir() {
+        System.out.println("Nombre del acta: "+nombre);
+    }
 }
