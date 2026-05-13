@@ -4,6 +4,7 @@
     <modules>
       <module fileurl="file://$PROJECT_DIR$/Interfaces.iml" filepath="$PROJECT_DIR$/Interfaces.iml" />
       <module fileurl="file://$PROJECT_DIR$/Tarea2_Interfaces/Tarea2_Interfaces.iml" filepath="$PROJECT_DIR$/Tarea2_Interfaces/Tarea2_Interfaces.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Tarea3_Interfaces/Tarea3_Interfaces.iml" filepath="$PROJECT_DIR$/Tarea3_Interfaces/Tarea3_Interfaces.iml" />
     </modules>
   </component>
 </project>
